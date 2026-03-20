@@ -68,7 +68,7 @@ export default function WeatherDashboard() {
       const realHistoricalData = await fetchLiveNasaData();
 
       // Step B: Send that data to our local FastAPI Model
-      const response = await fetch("http://127.0.0.1:8000/predict", {
+      const response = await fetch("https://srpt-weather-api.onrender.com/predict", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
